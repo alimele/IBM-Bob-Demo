@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harbor Energy – Sign in</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="login-wrap">
+    <div class="login-card">
+      <div class="brand"><span class="brand-mark"></span> Harbor Energy</div>
+      <h1>Sign in to your account</h1>
+      <p>Demo mode: pick a customer to sign in as. No password needed.</p>
+      <div id="users"></div>
+    </div>
+  </main>
+  <script>
+    const list = document.getElementById("users");
+    fetch("/api/users").then(r => r.json()).then(users => {
+      users.forEach(u => {
+        const b = document.createElement("button");
+        b.className = "user-btn";
+        b.innerHTML = `<span class="avatar">${u.name[0]}</span><span><strong>${u.name}</strong><small>${u.email}</small></span>`;
+        b.onclick = async () => {
+          await fetch("/api/login", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id: u.id }) });
+          location.href = "/account?id=" + u.id;
+        };
+        list.appendChild(b);
+      });
+    });
+  </script>
+</body>
+</html>

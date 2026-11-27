@@ -1,0 +1,38 @@
+{
+  "1042": {
+    "id": 1042, "name": "Maya Okafor", "email": "maya.okafor@example.com", "phone": "+1 555 0142",
+    "address": "14 Larch Street, Portland, OR", "plan": "Home Basic", "balance": 48.20, "card": "Visa ending 4417",
+    "invoices": [
+      { "date": "Nov 1, 2026", "amount": 48.20, "status": "Due" },
+      { "date": "Oct 1, 2026", "amount": 51.75, "status": "Paid" },
+      { "date": "Sep 1, 2026", "amount": 46.10, "status": "Paid" }
+    ]
+  },
+  "1043": {
+    "id": 1043, "name": "Daniel Reyes", "email": "d.reyes@example.com", "phone": "+1 555 0178",
+    "address": "902 Harbor Ave, Unit 5B, Seattle, WA", "plan": "Home Plus", "balance": 0, "card": "Mastercard ending 9021",
+    "invoices": [
+      { "date": "Nov 1, 2026", "amount": 89.00, "status": "Paid" },
+      { "date": "Oct 1, 2026", "amount": 92.40, "status": "Paid" },
+      { "date": "Sep 1, 2026", "amount": 87.35, "status": "Paid" }
+    ]
+  },
+  "1044": {
+    "id": 1044, "name": "Priya Nair", "email": "priya.nair@example.com", "phone": "+1 555 0113",
+    "address": "7 Cedar Court, Boise, ID", "plan": "Business Starter", "balance": 312.55, "card": "Amex ending 3008",
+    "invoices": [
+      { "date": "Nov 1, 2026", "amount": 312.55, "status": "Overdue" },
+      { "date": "Oct 1, 2026", "amount": 298.00, "status": "Paid" },
+      { "date": "Sep 1, 2026", "amount": 305.80, "status": "Paid" }
+    ]
+  },
+  "1045": {
+    "id": 1045, "name": "Tomas Lindqvist", "email": "tomas.l@example.com", "phone": "+1 555 0166",
+    "address": "55 Birch Lane, Spokane, WA", "plan": "Home Basic", "balance": 22.90, "card": "Visa ending 6650",
+    "invoices": [
+      { "date": "Nov 1, 2026", "amount": 22.90, "status": "Due" },
+      { "date": "Oct 1, 2026", "amount": 24.15, "status": "Paid" },
+      { "date": "Sep 1, 2026", "amount": 21.60, "status": "Paid" }
+    ]
+  }
+}
